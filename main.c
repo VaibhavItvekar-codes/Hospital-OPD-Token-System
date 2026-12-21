@@ -107,7 +107,7 @@ int main()
     printf("\nAll data loaded successfully!\n");
 
 
-    /* Main menu */
+   
 
     do
     {
@@ -188,7 +188,6 @@ int main()
 
                 bookToken(root, doctors, doctorCount);
 
-                clearInput();
 
                 break;
 
@@ -223,12 +222,7 @@ int main()
                     break;
                 }
 
-                printf("\nEnter doctor's note: ");
-
-                fgets(notes, sizeof(notes), stdin);
-
-                notes[strcspn(notes, "\n")] = '\0';
-
+               
                 callNextPatient(&doctors[index],notes);
 
                 break;
