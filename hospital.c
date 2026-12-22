@@ -69,7 +69,6 @@ struct Visit *loadHistory( int patientId)
                  "%s",
                  row[3] ? row[3] : "");
 
-        // Insert at beginning
         newNode->next = head;
         head = newNode;
     }
