@@ -4,12 +4,12 @@
 #include <mysql.h>
 
 #include "structures.h"
-#include "booking2.c"
+#include "booking.c"
 #include "BST.c"
 #include "history.c"
-#include "doctor3.c"
-#include "patirnt.c"
-#include "token.c"
+#include "doctor.c"
+#include "PATIENT.c"
+#include "token_actions.c"
 #include "report.c"
 #include "queue.c"
 
